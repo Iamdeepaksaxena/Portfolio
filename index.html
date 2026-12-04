@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deepak Kumar — AI/ML Engineer</title>
+<meta name="description" content="Deepak Kumar — AI/ML Engineer building production dispatch optimisers, agentic AI systems and fine-tuned LLMs.">
+<meta name="theme-color" content="#05060f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060f'/%3E%3Ctext x='32' y='42' font-size='28' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%2322d3ee'%3EDK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="loader" aria-hidden="true"><div class="loader-ring"></div><span>initialising neural net…</span></div>
+<div id="progress" aria-hidden="true"></div>
+<div id="cursor-glow" aria-hidden="true"></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a href="#top" class="brand" aria-label="Home"><span>DK</span></a>
+  <nav aria-label="Primary">
+    <a href="#about" data-nav="about">About</a>
+    <a href="#experience" data-nav="experience">Experience</a>
+    <a href="#projects" data-nav="projects">Projects</a>
+    <a href="#skills" data-nav="skills">Skills</a>
+    <a href="#contact" data-nav="contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section id="hero" class="hero" data-world="0">
+  <div class="wrap">
+    <p class="eyebrow reveal"><span class="dot"></span> Available for AI/ML roles</p>
+    <h1 class="reveal d1">Hi, I'm <span class="grad">Deepak&nbsp;Kumar</span></h1>
+    <p class="role reveal d2"><span id="typed"></span><span class="caret">|</span></p>
+    <p class="lead reveal d3">I build production AI systems — real-time dispatch optimisers, on-call agents that debug live incidents, and fine-tuned LLMs — and ship them with FastAPI, Docker and CI/CD.</p>
+    <div class="cta reveal d4">
+      <a class="btn primary" href="#projects">View my work</a>
+      <a class="btn ghost" href="assets/Deepak_Kumar_Resume.pdf" download>Download résumé</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section" data-world="1">
+  <div class="wrap about-grid">
+    <div class="about-space" aria-hidden="true"></div>
+    <div>
+      <p class="kicker reveal">// 01 — about</p>
+      <h2 class="reveal d1">Turning messy real-world problems into <span class="grad">shipped AI</span>.</h2>
+      <p class="reveal d2">At Fairdeal.market I developed production AI/ML solutions: a minute-by-minute OR-Tools dispatch optimiser handling 3,300+ orders a day, and an RCA investigator that debugs live production incidents without ever exposing real customer data.</p>
+      <p class="reveal d3">I'm hands-on with LLM fine-tuning (LoRA, DPO), RAG, agentic AI and MLOps — using Python, FastAPI, MongoDB, Docker and CI/CD to take models from notebook to production.</p>
+      <div class="stats">
+        <div class="stat card tilt reveal"><b><span data-count="3300" data-suffix="+">0</span></b><small>orders / day optimised</small></div>
+        <div class="stat card tilt reveal d1"><b><span data-count="97" data-prefix="~" data-suffix="%">0</span></b><small>rider auto-assignment, up from 34%</small></div>
+        <div class="stat card tilt reveal d2"><b><span data-count="70" data-suffix="%">0</span></b><small>less manual RCA effort</small></div>
+        <div class="stat card tilt reveal d3"><b><span data-count="94.08" data-decimals="2" data-suffix="%">0</span></b><small>ROC-AUC on churn model</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section" data-world="2">
+  <div class="wrap narrow">
+    <p class="kicker reveal">// 02 — experience</p>
+    <h2 class="reveal d1">Where I've <span class="grad">built things</span></h2>
+
+    <div class="timeline">
+      <article class="job card tilt reveal">
+        <header>
+          <div><h3>AI/ML Engineer Intern</h3><p class="org">Fairdeal.market</p></div>
+          <time>06/2026 – 11/2026</time>
+        </header>
+        <ul>
+          <li>Reduced manual RCA investigation effort by <b>70%</b> by building <b>Hawkeye</b>, an AI on-call agent tracing root causes across <b>MongoDB, Grafana and backend code</b>, with <b>8-type PII masking</b> and GitHub-PR playbooks.</li>
+          <li>Raised rider auto-assignment from <b>34% to ~97%</b> (18 warehouses, 3,300+ orders/day) by rebuilding real-time dispatch with <b>FastAPI, OR-Tools VRP and OSRM</b> to re-plan every minute under SLA.</li>
+          <li>Slashed SKU data entry from <b>30 minutes to under 5 seconds</b> with a <b>RapidOCR/ONNX</b> pipeline and <b>4 parallel Claude vision agents on AWS Bedrock</b> that extract product data from photos.</li>
+          <li>Predicted next-month ordering tier (<b>5 classes</b>) for <b>14.9K shops</b> by training a class-weighted <b>LightGBM</b> on <b>28 features from 361K+ orders</b>, served via FastAPI.</li>
+        </ul>
+        <div class="tags"><span>FastAPI</span><span>OR-Tools</span><span>OSRM</span><span>MongoDB</span><span>AWS Bedrock</span><span>LightGBM</span><span>Agentic AI</span></div>
+      </article>
+
+      <article class="job card tilt reveal">
+        <header>
+          <div><h3>Data Scientist Intern</h3><p class="org">Learnbay Pvt. Ltd.</p></div>
+          <time>12/2025 – 03/2026</time>
+        </header>
+        <ul>
+          <li>Achieved <b>94.08% ROC-AUC</b>, <b>82.13% recall</b> and <b>89.47% precision</b> on customer churn by benchmarking <b>6 tuned, cross-validated models</b> (KNN, SVC, Logistic Regression, Decision Tree, Random Forest, XGBoost) and selecting <b>XGBoost</b>.</li>
+          <li>Shortened manual ML preparation time by <b>30%</b> by automating workflows with <b>DVC and MLflow</b>, and shipping a Dockerised Flask API through <b>GitHub Actions CI/CD</b>.</li>
+        </ul>
+        <div class="tags"><span>XGBoost</span><span>MLflow</span><span>DVC</span><span>Docker</span><span>Flask</span><span>GitHub Actions</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section" data-world="3">
+  <div class="wrap">
+    <p class="kicker reveal">// 03 — projects</p>
+    <h2 class="reveal d1">Things I've <span class="grad">made &amp; shipped</span></h2>
+
+    <div class="proj-grid">
+      <article class="proj card tilt reveal">
+        <div class="proj-top"><span class="chip">LLM fine-tuning</span><span class="idx">01</span></div>
+        <h3>LaYRA</h3>
+        <p class="sub">Language Model for Yield Reasoning in Agriculture</p>
+        <p>Fine-tuned <b>TinyLlama-1.1B</b> for agriculture with a three-stage pipeline — <b>DAPT, SFT and DPO</b> — using LoRA on dual Tesla T4 GPUs. Trained on 25,000+ samples (10K DAPT + 15K SFT) and a custom 908-pair preference dataset.</p>
+        <div class="metrics">
+          <div><b>91.67%</b><small>DPO reward accuracy</small></div>
+          <div><b>0.45 → 0.82</b><small>BERTScore F1 post-DPO</small></div>
+        </div>
+        <div class="tags"><span>TinyLlama</span><span>HF Transformers</span><span>PEFT (LoRA)</span><span>TRL</span><span>DPO</span></div>
+        <div class="links"><a href="https://github.com/Iamdeepaksaxena" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="proj card tilt reveal d1">
+        <div class="proj-top"><span class="chip">Multi-agent AI</span><span class="idx">02</span></div>
+        <h3>TravelMind</h3>
+        <p class="sub">Multi-Agent AI Travel Planner</p>
+        <p>A grounded AI trip planner with <b>4 parallel LangGraph agents</b> integrating real flight, hotel, weather and currency APIs through FastAPI. Released through a <b>Jenkins + SonarQube</b> CI/CD pipeline with Docker and <b>373 automated tests</b> on every build.</p>
+        <div class="metrics">
+          <div><b>98.7%</b><small>complete plans (77/78)</small></div>
+          <div><b>95%</b><small>correct refusals (19/20)</small></div>
+        </div>
+        <div class="tags"><span>LangGraph</span><span>Groq</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>Jenkins</span><span>SonarQube</span><span>pytest</span></div>
+        <div class="links"><a href="https://github.com/Iamdeepaksaxena" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section" data-world="4">
+  <div class="wrap">
+    <p class="kicker reveal">// 04 — skills</p>
+    <h2 class="reveal d1">My <span class="grad">toolkit</span></h2>
+    <div class="skills-grid">
+      <div class="sphere-wrap reveal">
+        <canvas id="wordsphere" aria-label="Interactive 3D skill sphere. Drag to rotate."></canvas>
+        <small class="hint">drag to spin</small>
+      </div>
+      <div class="skill-cats">
+        <div class="cat card reveal"><h4>Programming &amp; Data</h4><p>Python, SQL, Pandas, NumPy, PostgreSQL, Data Structures &amp; Algorithms</p></div>
+        <div class="cat card reveal d1"><h4>ML &amp; AI</h4><p>Scikit-learn, TensorFlow, LightGBM, NLP, Transformers, CNNs, RNNs, LSTMs</p></div>
+        <div class="cat card reveal d2"><h4>Generative &amp; Agentic AI</h4><p>Claude Code, Claude Agent SDK, Hugging Face, LangChain, LangGraph, RAG, Multi-Agent Systems, Prompt Engineering, Tool Calling, LoRA, DPO, PEFT</p></div>
+        <div class="cat card reveal d3"><h4>Optimization &amp; Backend</h4><p>Google OR-Tools (VRP), OSRM, FastAPI, Flask, MongoDB, REST APIs</p></div>
+        <div class="cat card reveal d4"><h4>Cloud &amp; DevOps</h4><p>AWS (EC2, S3, IAM, Bedrock, SageMaker), Docker, MLflow, DVC, Git, GitHub, Linux, GitHub Actions, Jenkins, SonarQube, CI/CD</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section short">
+  <div class="wrap">
+    <p class="kicker reveal">// 05 — education &amp; certifications</p>
+    <div class="edu-grid">
+      <div class="card tilt reveal"><time>2023 – 2026</time><h3>B.Tech, Computer Science</h3><p class="org">Dr. A. P. J. Abdul Kalam Technical University</p><p class="score">CGPA 8.0 / 10</p></div>
+      <div class="card tilt reveal d1"><time>2019 – 2022</time><h3>Diploma, Electronics Engineering</h3><p class="org">Government Polytechnic Pilibhit</p><p class="score">77.74%</p></div>
+      <div class="card tilt reveal d2"><time>Certifications</time><h3>IBM &amp; HackerRank</h3>
+        <ul class="plain"><li>Machine Learning and Deep Learning — IBM</li><li>Data Science Methodology — IBM</li><li>HackerRank — 5★ SQL, 4★ Python</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact" data-world="5">
+  <div class="wrap center">
+    <p class="kicker reveal">// 06 — contact</p>
+    <h2 class="reveal d1">Let's build something <span class="grad">intelligent</span>.</h2>
+    <p class="lead reveal d2">Open to AI/ML engineering roles and interesting problems. The fastest way to reach me is email.</p>
+    <div class="cta reveal d3">
+      <a class="btn primary" href="mailto:deepakkumar.blyy@gmail.com">deepakkumar.blyy@gmail.com</a>
+    </div>
+    <div class="socials reveal d4">
+      <a href="https://linkedin.com/in/its-deepak-kumar" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Iamdeepaksaxena" target="_blank" rel="noopener">GitHub</a>
+      <a href="tel:+917902186774">+91 79021 86774</a>
+      <a href="assets/Deepak_Kumar_Resume.pdf" download>Résumé</a>
+    </div>
+  </div>
+  <footer>© <span id="year"></span> Deepak Kumar · Built with Three.js</footer>
+</section>
+
+</main>
+
+<script src="vendor/three.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
