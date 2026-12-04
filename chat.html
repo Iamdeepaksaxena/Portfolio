@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask — Deepak Kumar</title>
+<meta name="theme-color" content="#f6f8fc">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='42' font-size='28' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EDK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>(function(){try{document.documentElement.dataset.theme=localStorage.getItem('theme-v2')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}})();</script>
+<link rel="stylesheet" href="css/style.css?v=13">
+</head>
+<body class="chat-page">
+
+<header class="chat-top">
+  <a href="index.html" class="back">← Back to portfolio</a>
+  <div class="right"><span class="chat-name">Deepak</span><div class="theme-switch" role="group" aria-label="Colour theme"><button type="button" data-t="light">White</button><button type="button" data-t="dark">Black</button></div></div>
+</header>
+
+<main class="chat-main">
+  <div id="chat-log" class="chat-log" aria-live="polite"></div>
+</main>
+
+<div id="starters" class="starters">
+  <button type="button" data-q="Tell me about Deepak">Who is Deepak?</button>
+  <button type="button" data-q="Give me detailed information about Deepak's work experience">His experience</button>
+  <button type="button" data-q="What projects has Deepak built? Share the links">His projects</button>
+  <button type="button" data-q="Share Deepak's contact details and resume link">Contact &amp; resume</button>
+</div>
+
+<form id="chat-form" class="chat-form" autocomplete="off">
+  <input id="chat-input" type="text" maxlength="500" placeholder="Ask a question about Deepak…" aria-label="Your question" autofocus>
+  <button type="submit" id="chat-send">Ask</button>
+</form>
+
+<script src="js/theme.js?v=13"></script>
+<script src="js/config.js?v=13"></script>
+<script src="js/chat.js?v=13"></script>
+</body>
+</html>

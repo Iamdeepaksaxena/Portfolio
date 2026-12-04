@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deepak Kumar — AI/ML Engineer</title>
-<meta name="description" content="Deepak Kumar — AI/ML Engineer building production dispatch optimisers, agentic AI systems and fine-tuned LLMs.">
+<title>Deepak — AI/ML Engineer</title>
+<meta name="description" content="Deepak — AI/ML Engineer building production dispatch optimisers, agentic AI systems and fine-tuned LLMs.">
 <meta name="theme-color" content="#05060f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060f'/%3E%3Ctext x='32' y='42' font-size='28' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%2322d3ee'%3EDK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js');</script>
-<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');try{document.documentElement.dataset.theme=new URLSearchParams(location.search).get('t')==='light'||localStorage.getItem('theme-v2')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+<link rel="stylesheet" href="css/style.css?v=13">
 </head>
 <body>
 
@@ -29,22 +29,37 @@
     <a href="#skills" data-nav="skills">Skills</a>
     <a href="#contact" data-nav="contact">Contact</a>
   </nav>
+  <a href="chat.html" class="nav-ask"><span class="spark">✦</span> Ask AI</a>
+  <div class="theme-switch" role="group" aria-label="Colour theme"><button type="button" data-t="light">White</button><button type="button" data-t="dark">Black</button></div>
 </header>
 
 <main id="top">
 
 <!-- HERO -->
 <section id="hero" class="hero" data-world="0">
-  <div class="wrap">
-    <p class="eyebrow reveal"><span class="dot"></span> Available for AI/ML roles</p>
-    <h1 class="reveal d1">Hi, I'm <span class="grad">Deepak&nbsp;Kumar</span></h1>
+  <div class="wrap hero-wrap">
+  <div class="hero-copy">
+    <p class="eyebrow reveal"><span class="dot"></span> Available for AI/ML &amp; SDE roles</p>
+    <h1 class="reveal d1">Hi, I'm <span class="grad">Deepak</span></h1>
     <p class="role reveal d2"><span id="typed"></span><span class="caret">|</span></p>
     <p class="lead reveal d3">I build production AI systems — real-time dispatch optimisers, on-call agents that debug live incidents, and fine-tuned LLMs — and ship them with FastAPI, Docker and CI/CD.</p>
+    <form id="hero-ask" class="hero-ask reveal d4" autocomplete="off">
+      <span class="spark" aria-hidden="true">✦</span>
+      <input type="text" maxlength="500" placeholder="Ask about my experience, projects or skills…" aria-label="Ask the AI assistant about Deepak">
+      <button type="submit">Ask AI</button>
+    </form>
+
     <div class="cta reveal d4">
       <a class="btn primary" href="#projects">View my work</a>
-      <a class="btn ghost" href="assets/Deepak_Kumar_Resume.pdf" download>Download résumé</a>
+      <a class="btn ghost" href="assets/Deepak_Kumar_Resume.pdf" download>Download resume</a>
       <a class="btn ghost" href="#contact">Get in touch</a>
     </div>
+  </div>
+  <figure class="rag reveal d2" id="rag">
+    <figcaption class="rag-head"><span class="rag-dots" aria-hidden="true"><i></i><i></i><i></i></span><b>RAG</b> · Retrieval-Augmented Generation <span class="rag-live">● live demo</span></figcaption>
+    <div id="rag-svg"></div>
+    <p class="rag-step" id="rag-step" aria-live="off"></p>
+  </figure>
   </div>
   <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
 </section>
@@ -52,7 +67,6 @@
 <!-- ABOUT -->
 <section id="about" class="section" data-world="1">
   <div class="wrap about-grid">
-    <div class="about-space" aria-hidden="true"></div>
     <div>
       <p class="kicker reveal">// 01 — about</p>
       <h2 class="reveal d1">Turning messy real-world problems into <span class="grad">shipped AI</span>.</h2>
@@ -136,6 +150,42 @@
         <div class="tags"><span>LangGraph</span><span>Groq</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>Jenkins</span><span>SonarQube</span><span>pytest</span></div>
         <div class="links"><a href="https://github.com/Iamdeepaksaxena" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
+
+      <article class="proj card tilt reveal">
+        <div class="proj-top"><span class="chip">Agentic AI</span><span class="idx">03</span></div>
+        <h3>JobFlow</h3>
+        <p class="sub">AI job-hunting orchestrator for Claude Code</p>
+        <p>Give it your resume and what you want. <b>Claude Code drives LinkedIn, Naukri, Wellfound, Foundit and Instahyre live</b> (not a fixed scraper), keeps only jobs that fit, writes them to <b>Excel with apply links</b>, and finds HR and team emails per company, checked against mail servers. It never applies, sends mail or stores passwords.</p>
+        <div class="tags"><span>Claude Code</span><span>Agentic AI</span><span>Playwright</span><span>Python</span><span>Excel</span></div>
+        <div class="links"><a href="https://github.com/Iamdeepaksaxena/JobHunt" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="proj card tilt reveal d1">
+        <div class="proj-top"><span class="chip">LLM + web verification</span><span class="idx">04</span></div>
+        <h3>Fact-Checking Web App</h3>
+        <p class="sub">An AI “truth layer” for documents</p>
+        <p>Upload a PDF and the app <b>extracts factual claims</b> (statistics, dates, financial and technical figures), <b>cross-checks them against live web data</b>, and classifies each as <b>Verified, Inaccurate or False</b> in a structured report. Built to catch outdated or hallucinated claims in marketing and informational content.</p>
+        <div class="tags"><span>Python</span><span>OpenAI</span><span>Streamlit</span><span>PyPDF2</span><span>Web search APIs</span></div>
+        <div class="links"><a href="https://github.com/Iamdeepaksaxena/Fact-Checking-Web-App" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="proj card tilt reveal">
+        <div class="proj-top"><span class="chip">MLOps</span><span class="idx">05</span></div>
+        <h3>Customer Churn Prediction</h3>
+        <p class="sub">End-to-end ML + MLOps pipeline</p>
+        <p>A production-style ML workflow that predicts customer churn: data ingestion, preprocessing, feature engineering and a <b>comparison of six models</b> (KNN, SVC, Logistic Regression, Decision Tree, Random Forest, XGBoost). Experiments are tracked in <b>MLflow</b>, the pipeline is reproducible with <b>DVC</b>, shipped through <b>GitHub Actions</b> and <b>Docker</b>, and served by a Flask API.</p>
+        <div class="tags"><span>scikit-learn</span><span>XGBoost</span><span>MLflow</span><span>DVC</span><span>Docker</span><span>GitHub Actions</span><span>Flask</span></div>
+        <div class="links"><a href="https://github.com/Iamdeepaksaxena/Customer-Churn-Prediction-MLOps" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="proj card tilt reveal d1">
+        <div class="proj-top"><span class="chip">RAG</span><span class="idx">06</span></div>
+        <h3>Movie Recommendation Engine</h3>
+        <p class="sub">RAG-based, explainable movie suggestions</p>
+        <p>Describe what you feel like watching in plain English. The app embeds the <b>movies dataset with HuggingFace embeddings into Chroma</b>, retrieves semantically similar titles, and has <b>GPT-4o-mini</b> (via LangChain) explain why each is recommended, all in a Gradio interface.</p>
+        <div class="tags"><span>LangChain</span><span>OpenAI GPT-4o-mini</span><span>HF model</span><span>Chroma</span><span>Gradio</span></div>
+        <div class="links"><a href="https://github.com/Iamdeepaksaxena/Advanced-Movie-Recommendation-Engine" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
     </div>
   </div>
 </section>
@@ -187,15 +237,17 @@
       <a href="https://linkedin.com/in/its-deepak-kumar" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/Iamdeepaksaxena" target="_blank" rel="noopener">GitHub</a>
       <a href="tel:+917902186774">+91 79021 86774</a>
-      <a href="assets/Deepak_Kumar_Resume.pdf" download>Résumé</a>
+      <a href="assets/Deepak_Kumar_Resume.pdf" download>Resume</a>
     </div>
   </div>
-  <footer>© <span id="year"></span> Deepak Kumar · Built with Three.js</footer>
+  <footer>© <span id="year"></span> Deepak · Built with Three.js</footer>
 </section>
 
 </main>
 
 <script src="vendor/three.min.js"></script>
-<script src="js/main.js"></script>
+<script src="js/theme.js?v=13"></script>
+<script src="js/rag.js?v=13"></script>
+<script src="js/main.js?v=13"></script>
 </body>
 </html>
