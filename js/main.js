@@ -19,11 +19,9 @@
   (function typed() {
     const el = $('#typed');
     const lines = [
-      'AI/ML Engineer',
-      'LLM fine-tuning · LoRA · DPO',
-      'Agentic AI & RAG systems',
-      'Optimisation · OR-Tools VRP',
-      'MLOps · FastAPI · Docker · CI/CD'
+      'AI, Machine Learning and Generative AI',
+      'Agentic Systems · RAG · LLM fine-tuning',
+      'MLOps · FastAPI · Docker · CI/CD',
     ];
     if (reduceMotion) { el.textContent = lines[0]; return; }
     let li = 0, ci = 0, del = false;
@@ -37,6 +35,32 @@
       setTimeout(tick, wait);
     })();
   })();
+
+  /* ---------- Projects: two per row, the pager below moves to the next row ---------- */
+  function projectPager() {
+    const grid = document.querySelector('.pj-grid'), next = $('#pj-next'), dots = $('#pj-dots'), count = $('#pj-count');
+    if (!grid || !next) return;
+    const cards = Array.from(grid.children), mq = window.matchMedia('(max-width: 860px)');
+    let page = 0, first = true;
+    const per = () => (mq.matches ? 1 : 2), pages = () => Math.ceil(cards.length / per());
+    function show(go) {
+      const n = pages(); page = ((page % n) + n) % n;
+      cards.forEach((c, i) => {
+        const on = Math.floor(i / per()) === page; c.hidden = !on;
+        if (on) { c.classList.add('in'); $$('[data-count]', c).forEach(animateCount); }
+      });
+      dots.textContent = '';
+      for (let i = 0; i < n; i++) { const d = document.createElement('i'); if (i === page) d.className = 'on'; dots.appendChild(d); }
+      count.textContent = (page + 1) + ' / ' + n;
+      next.textContent = page === n - 1 ? 'Back to first projects ↺' : 'Click for more projects →';
+      if (go && !first) grid.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+      first = false;
+    }
+    next.addEventListener('click', () => { page++; show(true); });
+    mq.addEventListener('change', () => { page = 0; show(false); });
+    show(false);
+  }
+  projectPager();
 
   /* ---------- Reveal on scroll + counters ---------- */
   function animateCount(el) {
@@ -91,12 +115,13 @@
     });
   }
 
-  /* Hero "Ask AI" box -> opens the chat page */
+  /* Hero "Ask AI" box -> opens the corner assistant */
   const heroAsk = $('#hero-ask');
   if (heroAsk) heroAsk.addEventListener('submit', e => {
     e.preventDefault();
     const q = heroAsk.querySelector('input').value.trim();
-    window.location.href = 'chat.html' + (q ? '?q=' + encodeURIComponent(q) : '');
+    if (window.DKWidget) { window.DKWidget.open(q); heroAsk.querySelector('input').value = ''; }
+    else window.location.href = 'chat.html' + (q ? '?q=' + encodeURIComponent(q) : '');
   });
 
   /* ---------- Mouse state ---------- */
@@ -122,90 +147,6 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* ---------- Skill word sphere (2D canvas, 3D math) ---------- */
-  (function wordSphere() {
-    const canvas = $('#wordsphere');
-    const ctx = canvas.getContext('2d');
-    const words = ['Python', 'SQL', 'Pandas', 'NumPy', 'PostgreSQL', 'Scikit-learn', 'TensorFlow', 'LightGBM', 'NLP',
-      'Transformers', 'CNN', 'RNN', 'LSTM', 'Claude Agent SDK', 'Hugging Face', 'LangChain', 'LangGraph', 'RAG',
-      'Multi-Agent', 'Prompt Eng.', 'Tool Calling', 'LoRA', 'DPO', 'PEFT', 'OR-Tools', 'OSRM', 'FastAPI', 'Flask',
-      'MongoDB', 'REST APIs', 'AWS', 'Bedrock', 'SageMaker', 'Docker', 'MLflow', 'DVC', 'Git', 'Linux',
-      'GitHub Actions', 'Jenkins', 'SonarQube', 'CI/CD', 'DSA', 'XGBoost'];
-    const n = words.length, golden = Math.PI * (3 - Math.sqrt(5));
-    const pts = words.map((w, i) => {
-      const y = 1 - (i / (n - 1)) * 2, r = Math.sqrt(1 - y * y), th = golden * i;
-      return { w, x: Math.cos(th) * r, y, z: Math.sin(th) * r };
-    });
-    let W = 0, H = 0, dpr = 1;
-    function resize() {
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
-      W = canvas.clientWidth; H = canvas.clientHeight;
-      canvas.width = W * dpr; canvas.height = H * dpr;
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
-    resize();
-    window.addEventListener('resize', resize);
-
-    let vx = 0.004, vy = 0.002, dragging = false, lx = 0, ly = 0, hover = null, px = -999, py = -999, visible = true;
-    new IntersectionObserver(e => { visible = e[0].isIntersecting; }).observe(canvas);
-    canvas.addEventListener('pointerdown', e => { dragging = true; lx = e.clientX; ly = e.clientY; canvas.setPointerCapture(e.pointerId); });
-    canvas.addEventListener('pointerup', () => { dragging = false; });
-    canvas.addEventListener('pointercancel', () => { dragging = false; });
-    canvas.addEventListener('pointermove', e => {
-      const r = canvas.getBoundingClientRect();
-      px = e.clientX - r.left; py = e.clientY - r.top;
-      if (dragging) {
-        vy = (e.clientX - lx) * 0.0035; vx = -(e.clientY - ly) * 0.0035;
-        lx = e.clientX; ly = e.clientY;
-      }
-    });
-    canvas.addEventListener('pointerleave', () => { px = py = -999; });
-
-    function frame() {
-      requestAnimationFrame(frame);
-      if (!visible) return;
-      if (!dragging) { // ease back to a gentle auto-spin
-        vx += (0.0015 - vx) * 0.03;
-        vy += (0.004 - vy) * 0.03;
-        if (reduceMotion) vx = vy = 0;
-      }
-      const cx = Math.cos(vx), sx = Math.sin(vx), cy = Math.cos(vy), sy = Math.sin(vy);
-      pts.forEach(p => { // rotate around X then Y
-        let y = p.y * cx - p.z * sx, z = p.y * sx + p.z * cx;
-        let x = p.x * cy + z * sy; z = -p.x * sy + z * cy;
-        p.x = x; p.y = y; p.z = z;
-      });
-      ctx.clearRect(0, 0, W, H);
-      const R = Math.min(W, H) * 0.38, c = W / 2;
-      const proj = pts.map(p => {
-        const s = 1 / (1.9 - p.z * 0.8);
-        return { p, sx: c + p.x * R * s * 1.9, sy: H / 2 + p.y * R * s * 1.9, d: (p.z + 1) / 2 };
-      }).sort((a, b) => a.p.z - b.p.z);
-      hover = null; let best = 28;
-      proj.forEach(o => { const d = Math.hypot(o.sx - px, o.sy - py); if (d < best && o.d > 0.35) { best = d; hover = o; } });
-      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      proj.forEach(o => {
-        const size = 10 + o.d * 8 + (o === hover ? 3 : 0);
-        ctx.font = `${o === hover ? 600 : 500} ${size}px "Space Grotesk",sans-serif`;
-        const a = 0.18 + o.d * 0.82;
-        const lightMode = document.documentElement.dataset.theme === 'light';
-        if (lightMode) {
-          ctx.shadowBlur = 0; const t = o.d;
-          ctx.fillStyle = o === hover ? '#0f172a' : `rgba(${Math.round(91 + (14 - 91) * t)},${Math.round(33 + (116 - 33) * t)},${Math.round(182 + (144 - 182) * t)},${Math.min(1, 0.35 + o.d * 0.65)})`;
-        } else if (o === hover) { ctx.fillStyle = '#ffffff'; ctx.shadowColor = '#22d3ee'; ctx.shadowBlur = 16; }
-        else {
-          ctx.shadowBlur = 0;
-          // back = violet, front = cyan
-          const t = o.d;
-          ctx.fillStyle = `rgba(${Math.round(139 + (34 - 139) * t)},${Math.round(92 + (211 - 92) * t)},${Math.round(246 + (238 - 246) * t)},${a})`;
-        }
-        ctx.fillText(o.p.w, o.sx, o.sy);
-      });
-      ctx.shadowBlur = 0;
-    }
-    frame();
-  })();
-
   /* ====================================================================
      THREE.js background scene
      ==================================================================== */
@@ -221,7 +162,7 @@
   const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 100);
   camera.position.z = 10;
 
-  const COL = { cyan: 0x22d3ee, violet: 0x8b5cf6, pink: 0xf472b6, white: 0xffffff };
+  const COL = { cyan: 0xff2d55, violet: 0xff7a45, pink: 0xffc2cc, white: 0xffffff };
 
   // round soft sprite for points
   const dotTex = (() => {
@@ -249,7 +190,7 @@
     sp[i * 3 + 2] = -Math.random() * 40 - 2;
   }
   starGeo.setAttribute('position', new THREE.BufferAttribute(sp, 3));
-  const stars = new THREE.Points(starGeo, mat.pts(0xaab4ff, 0.09, 0.7));
+  const stars = new THREE.Points(starGeo, mat.pts(0xffd5dc, 0.09, 0.6));
   scene.add(stars);
 
   /* --- World objects (each pinned to a page section) --- */
@@ -346,7 +287,7 @@
   const glyphTex = (txt) => {
     const c = document.createElement('canvas'); c.width = 128; c.height = 64;
     const g = c.getContext('2d'); g.font = '700 38px JetBrains Mono, Consolas, monospace'; g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.shadowColor = '#22d3ee'; g.shadowBlur = 10; g.fillStyle = '#fff'; g.fillText(txt, 64, 34);
+    g.shadowColor = '#ff2d55'; g.shadowBlur = 10; g.fillStyle = '#fff'; g.fillText(txt, 64, 34);
     const t = new THREE.CanvasTexture(c); return t;
   };
   function glyphs(list, radius, color) {
@@ -383,7 +324,7 @@
     const c = document.createElement('canvas'); c.width = 320; c.height = 80;
     const g = c.getContext('2d'); let fs = 40; g.font = '700 40px JetBrains Mono, Consolas, monospace'; while (g.measureText(txt).width > 290 && fs > 12) { fs -= 2; g.font = '700 ' + fs + 'px JetBrains Mono, Consolas, monospace'; }
     g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.shadowColor = glow || '#22d3ee'; g.shadowBlur = 10; g.fillStyle = '#fff'; g.fillText(txt, 160, 42);
+    g.shadowColor = glow || '#ff2d55'; g.shadowBlur = 10; g.fillStyle = '#fff'; g.fillText(txt, 160, 42);
     const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), color, transparent: true, opacity: 1, blending: THREE.AdditiveBlending, depthWrite: false }));
     sp.scale.set(w, w / 4, 1); return sp;
   };
@@ -412,7 +353,7 @@
       cx.clearRect(0, 0, 640, 400); cx.font = '600 31px JetBrains Mono, Consolas, monospace'; cx.textBaseline = 'top';
       const lines = FULL.slice(0, typed).split('\n'), first = Math.max(0, lines.length - 10);
       lines.slice(first).forEach((ln, i) => {
-        const t = ln.trim(); cx.fillStyle = t.startsWith('#') ? '#8b93c9' : /^(def|async|for|return)/.test(t) ? '#c4a8ff' : t.startsWith('@') ? '#f472b6' : t.startsWith('$') ? '#9ff0a8' : t.startsWith('CI') ? '#34d399' : '#7be8fb';
+        const t = ln.trim(); cx.fillStyle = t.startsWith('#') ? '#9a9aa5' : /^(def|async|for|return)/.test(t) ? '#ffb08a' : t.startsWith('@') ? '#ff9bb0' : t.startsWith('$') ? '#9ff0a8' : t.startsWith('CI') ? '#34d399' : '#ff8aa0';
         cx.fillText(ln, 22, 18 + i * 38);
       });
       if (((performance.now() / 450) | 0) % 2 === 0) { const l = lines[lines.length - 1], y = 18 + (Math.min(lines.length, 10) - 1) * 38; cx.fillStyle = '#fff'; cx.fillRect(22 + cx.measureText(l).width + 3, y + 2, 16, 30); }
@@ -466,9 +407,6 @@
     const ball = new THREE.Mesh(new THREE.SphereGeometry(0.13, 16, 16), mat.solid(COL.white, 1)); g.add(ball);
     const TN = 240, tp = new Float32Array(TN * 3), tg = new THREE.BufferGeometry(); tg.setAttribute('position', new THREE.BufferAttribute(tp, 3)); tg.setDrawRange(0, 0);
     g.add(new THREE.Line(tg, mat.line(COL.cyan, 1)));
-    const lo = mkLabel('loss', COL.pink, 0.9); lo.position.set(1.9, 1.7, -1.9); g.add(lo);
-    const mn = mkLabel('minimum', COL.cyan, 1.5); mn.position.set(0, -0.65, 0); g.add(mn);
-    const gd = mkLabel('gradient descent', COL.white, 2.6); gd.position.set(0, 2.1, 0); outer.add(gd);
     let x, z, n, wait, acc;
     const reset = () => { const a = Math.random() * Math.PI * 2, r = 1.5 + Math.random() * 0.5; x = Math.cos(a) * r; z = Math.sin(a) * r; n = 0; wait = 0; acc = 0; tg.setDrawRange(0, 0); };
     reset();
@@ -524,9 +462,7 @@
 
   // x = fraction of half-viewport-width (desktop), mobile positions used under 900px
   const defs = [
-    { sel: '#experience', make: makeAgile,       x: 0.66,  mx: 0.9,  s: 0.85, mobileS: 0.5,  yaw: -0.3, sway: 0.4,  op: 1.0,  mop: 0.2 },
-    { sel: '#projects',   make: makeGitGraph,    x: 0.56,  mx: -0.9, s: 0.78, mobileS: 0.5,  yaw: -0.15, sway: 0.3, op: 1.0,  mop: 0.2, off: 200 },
-    { sel: '#contact',    make: makeGradDescent, x: 0.0,   mx: 0.0,  s: 0.8, mobileS: 0.6,  yaw: -0.15, sway: 0.4, op: 0.7,  mop: 0.3, off: 800 }
+    { sel: '#projects',   make: makeGitGraph,    x: 0.56,  mx: -0.9, s: 0.78, mobileS: 0.5,  yaw: -0.15, sway: 0.3, op: 1.0,  mop: 0.2, off: 200 }
   ].map(d => {
     const group = d.make();
     group.traverse(o => { if (o.material) o.material.userData.base = o.material.opacity; });
