@@ -282,7 +282,7 @@ def prepare(message, history):
 
 # ---------------------------------------------------------------- HTTP
 # ---------------------------------------------------------------- contact form
-CONTACT_FILE = ROOT / "backend" / "messages.jsonl"
+CONTACT_FILE = (Path("/tmp") if os.environ.get("VERCEL") else ROOT / "backend") / "messages.jsonl"  # Vercel only allows writes in /tmp
 EMAIL_RE = re.compile(r"^[^@\s]{1,64}@[^@\s]{1,255}\.[^@\s.]{2,}$")
 _chits = defaultdict(deque)
 
@@ -376,6 +376,10 @@ class Handler(SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(raw)
 
+    def _ip(self):  # behind Vercel / a proxy the real visitor address is in X-Forwarded-For
+        fwd = self.headers.get("X-Forwarded-For", "")
+        return fwd.split(",")[0].strip() if fwd else self.client_address[0]
+
     def _contact(self):
         try:
             n = int(self.headers.get("Content-Length", "0"))
@@ -398,7 +402,7 @@ class Handler(SimpleHTTPRequestHandler):
             return self._json(400, {"error": "Please enter a valid email address."})
         if len(message) < 5:
             return self._json(400, {"error": "Please write a short message."})
-        if not contact_rate_ok(self.client_address[0]):
+        if not contact_rate_ok(self._ip()):
             return self._json(429, {"error": "Too many messages. Please try again in a few minutes."})
         rec = {"time": time.strftime("%Y-%m-%d %H:%M:%S"), "name": name, "email": email, "topic": topic, "message": message}
         try:
@@ -437,7 +441,7 @@ class Handler(SimpleHTTPRequestHandler):
         except (ValueError, TypeError):
             return self._json(400, {"error": "Bad request."})
 
-        ip = self.client_address[0]
+        ip = self._ip()
         if not rate_ok(ip):
             return self._json(429, {"error": "Too many questions — please wait a moment."})
         if not API_KEY:
