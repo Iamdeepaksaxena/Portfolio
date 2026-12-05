@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deepak — AI/ML Engineer</title>
-<meta name="description" content="Deepak — AI/ML Engineer building production dispatch optimisers, agentic AI systems and fine-tuned LLMs.">
-<meta name="theme-color" content="#05060f">
+<meta name="description" content="Deepak — AI/ML Engineer: fine-tuned LLMs (LoRA, DPO), RAG and multi-agent systems, and ML models shipped to production.">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060f'/%3E%3Ctext x='32' y='42' font-size='28' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%2322d3ee'%3EDK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js');try{document.documentElement.dataset.theme=new URLSearchParams(location.search).get('t')==='light'||localStorage.getItem('theme-v2')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
-<link rel="stylesheet" href="css/style.css?v=13">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');try{document.documentElement.dataset.theme=new URLSearchParams(location.search).get('t')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+<link rel="stylesheet" href="css/style.css?v=103">
 </head>
 <body>
 
@@ -29,7 +29,6 @@
     <a href="#skills" data-nav="skills">Skills</a>
     <a href="#contact" data-nav="contact">Contact</a>
   </nav>
-  <a href="chat.html" class="nav-ask"><span class="spark">✦</span> Ask AI</a>
   <div class="theme-switch" role="group" aria-label="Colour theme"><button type="button" data-t="light">White</button><button type="button" data-t="dark">Black</button></div>
 </header>
 
@@ -42,7 +41,7 @@
     <p class="eyebrow reveal"><span class="dot"></span> Available for AI/ML &amp; SDE roles</p>
     <h1 class="reveal d1">Hi, I'm <span class="grad">Deepak</span></h1>
     <p class="role reveal d2"><span id="typed"></span><span class="caret">|</span></p>
-    <p class="lead reveal d3">I build production AI systems — real-time dispatch optimisers, on-call agents that debug live incidents, and fine-tuned LLMs — and ship them with FastAPI, Docker and CI/CD.</p>
+    <p class="lead reveal d3">I believe data is more than numbers—it is a language through which the world reveals its patterns. I’m a <strong>Data Scientist and AI/ML Engineer</strong> focused on <strong>AI, Machine Learning, Generative AI and Agentic Systems</strong>, building practical systems that turn data and ideas into useful products.</p>
     <form id="hero-ask" class="hero-ask reveal d4" autocomplete="off">
       <span class="spark" aria-hidden="true">✦</span>
       <input type="text" maxlength="500" placeholder="Ask about my experience, projects or skills…" aria-label="Ask the AI assistant about Deepak">
@@ -68,16 +67,10 @@
 <section id="about" class="section" data-world="1">
   <div class="wrap about-grid">
     <div>
-      <p class="kicker reveal">// 01 — about</p>
+      <p class="kicker reveal">About</p>
       <h2 class="reveal d1">Turning messy real-world problems into <span class="grad">shipped AI</span>.</h2>
-      <p class="reveal d2">At Fairdeal.market I developed production AI/ML solutions: a minute-by-minute OR-Tools dispatch optimiser handling 3,300+ orders a day, and an RCA investigator that debugs live production incidents without ever exposing real customer data.</p>
-      <p class="reveal d3">I'm hands-on with LLM fine-tuning (LoRA, DPO), RAG, agentic AI and MLOps — using Python, FastAPI, MongoDB, Docker and CI/CD to take models from notebook to production.</p>
-      <div class="stats">
-        <div class="stat card tilt reveal"><b><span data-count="3300" data-suffix="+">0</span></b><small>orders / day optimised</small></div>
-        <div class="stat card tilt reveal d1"><b><span data-count="97" data-prefix="~" data-suffix="%">0</span></b><small>rider auto-assignment, up from 34%</small></div>
-        <div class="stat card tilt reveal d2"><b><span data-count="70" data-suffix="%">0</span></b><small>less manual RCA effort</small></div>
-        <div class="stat card tilt reveal d3"><b><span data-count="94.08" data-decimals="2" data-suffix="%">0</span></b><small>ROC-AUC on churn model</small></div>
-      </div>
+      <p class="reveal d2 intro">I have <strong>6 months of experience</strong> building <strong>end-to-end AI/ML systems</strong> at <strong>Fairdeal.market</strong>, where I built <strong>4+ systems that are live in the real world</strong>. <strong>Hawkeye</strong>, an <strong>AI on-call agent</strong>, cut manual <strong>RCA</strong> effort by <strong>70%</strong>. <strong>Claude vision agents</strong> took SKU entry from 30 minutes to <strong>under 5 seconds</strong>. A <strong>LightGBM</strong> model predicts the ordering tier of <strong>14.9K</strong> shops. An <strong>OR-Tools dispatch optimiser</strong> raised <strong>rider auto-assignment</strong> from <strong>34%</strong> to about <strong>97%</strong> across <strong>3,300+</strong> orders a day.</p>
+
     </div>
   </div>
 </section>
@@ -85,27 +78,38 @@
 <!-- EXPERIENCE -->
 <section id="experience" class="section" data-world="2">
   <div class="wrap narrow">
-    <p class="kicker reveal">// 02 — experience</p>
+    <p class="kicker reveal">Experience</p>
     <h2 class="reveal d1">Where I've <span class="grad">built things</span></h2>
+
+    <div id="sdlc" class="sdlc reveal d1" aria-label="Animated 3D diagram of the machine-learning lifecycle: data, prepare, train, evaluate, deploy, monitor, then back to data">
+      <canvas></canvas>
+      <div class="sd-cap">
+        <span class="sd-n">01</span>
+        <div class="sd-body"><p class="sd-t"></p><p class="sd-tools"></p><p class="sd-r"></p></div>
+      </div>
+      <div class="sd-nav" role="group" aria-label="Lifecycle stage">
+        <button type="button">Data</button><button type="button">Prepare</button><button type="button">Train</button><button type="button">Evaluate</button><button type="button">Deploy</button><button type="button">Monitor</button>
+      </div>
+    </div>
 
     <div class="timeline">
       <article class="job card tilt reveal">
         <header>
-          <div><h3>AI/ML Engineer Intern</h3><p class="org">Fairdeal.market</p></div>
+          <div><h3>AI/ML Engineer Intern</h3><p class="org">Fairdeal.market</p><p class="loc"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Gurugram, Haryana</p></div>
           <time>06/2026 – 11/2026</time>
         </header>
         <ul>
           <li>Reduced manual RCA investigation effort by <b>70%</b> by building <b>Hawkeye</b>, an AI on-call agent tracing root causes across <b>MongoDB, Grafana and backend code</b>, with <b>8-type PII masking</b> and GitHub-PR playbooks.</li>
-          <li>Raised rider auto-assignment from <b>34% to ~97%</b> (18 warehouses, 3,300+ orders/day) by rebuilding real-time dispatch with <b>FastAPI, OR-Tools VRP and OSRM</b> to re-plan every minute under SLA.</li>
           <li>Slashed SKU data entry from <b>30 minutes to under 5 seconds</b> with a <b>RapidOCR/ONNX</b> pipeline and <b>4 parallel Claude vision agents on AWS Bedrock</b> that extract product data from photos.</li>
           <li>Predicted next-month ordering tier (<b>5 classes</b>) for <b>14.9K shops</b> by training a class-weighted <b>LightGBM</b> on <b>28 features from 361K+ orders</b>, served via FastAPI.</li>
+          <li>Raised rider auto-assignment from <b>34% to ~97%</b> (18 warehouses, 3,300+ orders/day) by rebuilding real-time dispatch with <b>FastAPI, OR-Tools VRP and OSRM</b> to re-plan every minute under SLA.</li>
         </ul>
         <div class="tags"><span>FastAPI</span><span>OR-Tools</span><span>OSRM</span><span>MongoDB</span><span>AWS Bedrock</span><span>LightGBM</span><span>Agentic AI</span></div>
       </article>
 
       <article class="job card tilt reveal">
         <header>
-          <div><h3>Data Scientist Intern</h3><p class="org">Learnbay Pvt. Ltd.</p></div>
+          <div><h3>Data Scientist Intern</h3><p class="org">Learnbay Pvt. Ltd.</p><p class="loc"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Remote</p></div>
           <time>12/2025 – 03/2026</time>
         </header>
         <ul>
@@ -120,93 +124,101 @@
 
 <!-- PROJECTS -->
 <section id="projects" class="section" data-world="3">
-  <div class="wrap">
-    <p class="kicker reveal">// 03 — projects</p>
-    <h2 class="reveal d1">Things I've <span class="grad">made &amp; shipped</span></h2>
-
-    <div class="proj-grid">
-      <article class="proj card tilt reveal">
-        <div class="proj-top"><span class="chip">LLM fine-tuning</span><span class="idx">01</span></div>
-        <h3>LaYRA</h3>
-        <p class="sub">Language Model for Yield Reasoning in Agriculture</p>
-        <p>Fine-tuned <b>TinyLlama-1.1B</b> for agriculture with a three-stage pipeline — <b>DAPT, SFT and DPO</b> — using LoRA on dual Tesla T4 GPUs. Trained on 25,000+ samples (10K DAPT + 15K SFT) and a custom 908-pair preference dataset.</p>
-        <div class="metrics">
-          <div><b>91.67%</b><small>DPO reward accuracy</small></div>
-          <div><b>0.45 → 0.82</b><small>BERTScore F1 post-DPO</small></div>
+  <div class="pj-inner">
+    <div class="dk-header reveal">
+      <span class="dk-eyebrow">Projects</span>
+      <h2 class="dk-h2">AI systems built to solve real problems</h2>
+    </div>
+    <div class="pj-grid">
+      <article class="pj-card reveal" style="--ca:#ff2d55" id="pj-layra">
+        <div class="pj-media"><canvas class="pj-cv" data-scene="layra" aria-hidden="true"></canvas><span class="pj-num">01</span></div>
+        <div class="pj-body">
+          <span class="pj-cat"><i></i>LLM fine-tuning · LoRA</span>
+          <h3 class="pj-title">LaYRA</h3>
+          <p class="pj-lead">A domain-specific language model for agricultural reasoning and question answering: crop management, soil science, irrigation, fertilizers, pests and diseases.</p>
+          <p class="pj-impl"><b class="pj-il">Implementation:</b> TinyLlama-1.1B fine-tuned in three stages (DAPT, SFT, DPO) with LoRA, using PyTorch, Hugging Face Transformers, PEFT and TRL on Kaggle (2× Tesla T4).</p>
+          <div class="pj-tags"><span>TinyLlama</span><span>PyTorch</span><span>HF Transformers</span><span>PEFT (LoRA)</span><span>TRL (DPO)</span></div>
+          <div class="pj-actions"><button type="button" class="pj-case" data-case="layra">Case Study →</button><a class="pj-gh" href="https://github.com/Iamdeepaksaxena/LaYRA-Language-model-for-Yield-Reasoning-in-Agriculture" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg><span>GitHub</span></a></div>
         </div>
-        <div class="tags"><span>TinyLlama</span><span>HF Transformers</span><span>PEFT (LoRA)</span><span>TRL</span><span>DPO</span></div>
-        <div class="links"><a href="https://github.com/Iamdeepaksaxena" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
-
-      <article class="proj card tilt reveal d1">
-        <div class="proj-top"><span class="chip">Multi-agent AI</span><span class="idx">02</span></div>
-        <h3>TravelMind</h3>
-        <p class="sub">Multi-Agent AI Travel Planner</p>
-        <p>A grounded AI trip planner with <b>4 parallel LangGraph agents</b> integrating real flight, hotel, weather and currency APIs through FastAPI. Released through a <b>Jenkins + SonarQube</b> CI/CD pipeline with Docker and <b>373 automated tests</b> on every build.</p>
-        <div class="metrics">
-          <div><b>98.7%</b><small>complete plans (77/78)</small></div>
-          <div><b>95%</b><small>correct refusals (19/20)</small></div>
+      <article class="pj-card reveal" style="--ca:#ff7a45" id="pj-travelmind">
+        <div class="pj-media"><canvas class="pj-cv" data-scene="travelmind" aria-hidden="true"></canvas><span class="pj-num">02</span></div>
+        <div class="pj-body">
+          <span class="pj-cat"><i></i>Multi-agent AI · LangGraph</span>
+          <h3 class="pj-title">TravelMind</h3>
+          <p class="pj-lead">An end-to-end multi-agent AI platform that automates travel planning, from flights and hotels to weather and exchange rates.</p>
+          <p class="pj-impl"><b class="pj-il">Implementation:</b> Four parallel LangGraph agents (flights, hotels, weather, currency), a Groq-served planner LLM, FastAPI and PostgreSQL, deployed on Vercel.</p>
+          <div class="pj-tags"><span>LangGraph</span><span>Groq</span><span>FastAPI</span><span>PostgreSQL</span><span>Vercel</span><span>Jenkins</span><span>SonarQube</span></div>
+          <div class="pj-actions"><button type="button" class="pj-case" data-case="travelmind">Case Study →</button><a class="pj-live" href="https://travel-mind-multi-agent-ai-travel-p.vercel.app" target="_blank" rel="noopener"><i></i>Live demo</a><a class="pj-gh" href="https://github.com/Iamdeepaksaxena/TravelMind-Multi-Agent-AI-Travel-Planner" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg><span>GitHub</span></a></div>
         </div>
-        <div class="tags"><span>LangGraph</span><span>Groq</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>Jenkins</span><span>SonarQube</span><span>pytest</span></div>
-        <div class="links"><a href="https://github.com/Iamdeepaksaxena" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
-
-      <article class="proj card tilt reveal">
-        <div class="proj-top"><span class="chip">Agentic AI</span><span class="idx">03</span></div>
-        <h3>JobFlow</h3>
-        <p class="sub">AI job-hunting orchestrator for Claude Code</p>
-        <p>Give it your resume and what you want. <b>Claude Code drives LinkedIn, Naukri, Wellfound, Foundit and Instahyre live</b> (not a fixed scraper), keeps only jobs that fit, writes them to <b>Excel with apply links</b>, and finds HR and team emails per company, checked against mail servers. It never applies, sends mail or stores passwords.</p>
-        <div class="tags"><span>Claude Code</span><span>Agentic AI</span><span>Playwright</span><span>Python</span><span>Excel</span></div>
-        <div class="links"><a href="https://github.com/Iamdeepaksaxena/JobHunt" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <article class="pj-card reveal" style="--ca:#38bdf8" id="pj-churn">
+        <div class="pj-media"><canvas class="pj-cv" data-scene="churn" aria-hidden="true"></canvas><span class="pj-num">03</span></div>
+        <div class="pj-body">
+          <span class="pj-cat"><i></i>MLOps · End-to-end</span>
+          <h3 class="pj-title">Customer Churn Prediction</h3>
+          <p class="pj-lead">An end-to-end machine learning and MLOps project that predicts whether a customer is likely to churn.</p>
+          <p class="pj-impl"><b class="pj-il">Implementation:</b> Six models benchmarked, XGBoost selected, with MLflow tracking, a DVC pipeline, a Flask API, Docker and GitHub Actions CI/CD.</p>
+          <div class="pj-tags"><span>XGBoost</span><span>MLflow</span><span>DVC</span><span>Docker</span><span>Flask</span><span>GitHub Actions</span></div>
+          <div class="pj-actions"><button type="button" class="pj-case" data-case="churn">Case Study →</button><a class="pj-gh" href="https://github.com/Iamdeepaksaxena/Customer-Churn-Prediction-MLOps" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg><span>GitHub</span></a></div>
+        </div>
       </article>
-
-      <article class="proj card tilt reveal d1">
-        <div class="proj-top"><span class="chip">LLM + web verification</span><span class="idx">04</span></div>
-        <h3>Fact-Checking Web App</h3>
-        <p class="sub">An AI “truth layer” for documents</p>
-        <p>Upload a PDF and the app <b>extracts factual claims</b> (statistics, dates, financial and technical figures), <b>cross-checks them against live web data</b>, and classifies each as <b>Verified, Inaccurate or False</b> in a structured report. Built to catch outdated or hallucinated claims in marketing and informational content.</p>
-        <div class="tags"><span>Python</span><span>OpenAI</span><span>Streamlit</span><span>PyPDF2</span><span>Web search APIs</span></div>
-        <div class="links"><a href="https://github.com/Iamdeepaksaxena/Fact-Checking-Web-App" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <article class="pj-card reveal" style="--ca:#a78bfa" id="pj-movie">
+        <div class="pj-media"><canvas class="pj-cv" data-scene="movie" aria-hidden="true"></canvas><span class="pj-num">04</span></div>
+        <div class="pj-body">
+          <span class="pj-cat"><i></i>RAG · Explainable</span>
+          <h3 class="pj-title">Movie Recommendation Engine</h3>
+          <p class="pj-lead">An AI movie recommendation engine that delivers context-aware, explainable suggestions using Retrieval-Augmented Generation (RAG).</p>
+          <p class="pj-impl"><b class="pj-il">Implementation:</b> LangChain with GPT-4o-mini, HuggingFace embeddings and a Chroma vector store for semantic search, served through Gradio.</p>
+          <div class="pj-tags"><span>LangChain</span><span>OpenAI</span><span>HuggingFace</span><span>Chroma</span><span>Gradio</span></div>
+          <div class="pj-actions"><button type="button" class="pj-case" data-case="movie">Case Study →</button><a class="pj-gh" href="https://github.com/Iamdeepaksaxena/Advanced-Movie-Recommendation-Engine" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg><span>GitHub</span></a></div>
+        </div>
       </article>
-
-      <article class="proj card tilt reveal">
-        <div class="proj-top"><span class="chip">MLOps</span><span class="idx">05</span></div>
-        <h3>Customer Churn Prediction</h3>
-        <p class="sub">End-to-end ML + MLOps pipeline</p>
-        <p>A production-style ML workflow that predicts customer churn: data ingestion, preprocessing, feature engineering and a <b>comparison of six models</b> (KNN, SVC, Logistic Regression, Decision Tree, Random Forest, XGBoost). Experiments are tracked in <b>MLflow</b>, the pipeline is reproducible with <b>DVC</b>, shipped through <b>GitHub Actions</b> and <b>Docker</b>, and served by a Flask API.</p>
-        <div class="tags"><span>scikit-learn</span><span>XGBoost</span><span>MLflow</span><span>DVC</span><span>Docker</span><span>GitHub Actions</span><span>Flask</span></div>
-        <div class="links"><a href="https://github.com/Iamdeepaksaxena/Customer-Churn-Prediction-MLOps" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <article class="pj-card reveal" style="--ca:#f59e0b" id="pj-jobflow">
+        <div class="pj-media"><canvas class="pj-cv" data-scene="jobflow" aria-hidden="true"></canvas><span class="pj-num">05</span></div>
+        <div class="pj-body">
+          <span class="pj-cat"><i></i>Agentic AI · Claude Code</span>
+          <h3 class="pj-title">JobFlow</h3>
+          <p class="pj-lead">An AI job-hunting orchestrator for Claude Code. It searches five job sites, keeps the jobs that fit your resume and finds HR emails for each company.</p>
+          <p class="pj-impl"><b class="pj-il">Implementation:</b> Claude Code drives LinkedIn, Naukri, Wellfound, Foundit and Instahyre with Playwright, and writes the results to an Excel JobTracker.</p>
+          <div class="pj-tags"><span>Claude Code</span><span>Python</span><span>Playwright</span><span>Excel</span></div>
+          <div class="pj-actions"><button type="button" class="pj-case" data-case="jobflow">Case Study →</button><a class="pj-gh" href="https://github.com/Iamdeepaksaxena/JobHunt" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg><span>GitHub</span></a></div>
+        </div>
       </article>
-
-      <article class="proj card tilt reveal d1">
-        <div class="proj-top"><span class="chip">RAG</span><span class="idx">06</span></div>
-        <h3>Movie Recommendation Engine</h3>
-        <p class="sub">RAG-based, explainable movie suggestions</p>
-        <p>Describe what you feel like watching in plain English. The app embeds the <b>movies dataset with HuggingFace embeddings into Chroma</b>, retrieves semantically similar titles, and has <b>GPT-4o-mini</b> (via LangChain) explain why each is recommended, all in a Gradio interface.</p>
-        <div class="tags"><span>LangChain</span><span>OpenAI GPT-4o-mini</span><span>HF model</span><span>Chroma</span><span>Gradio</span></div>
-        <div class="links"><a href="https://github.com/Iamdeepaksaxena/Advanced-Movie-Recommendation-Engine" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <article class="pj-card reveal" style="--ca:#34d399" id="pj-factcheck">
+        <div class="pj-media"><canvas class="pj-cv" data-scene="factcheck" aria-hidden="true"></canvas><span class="pj-num">06</span></div>
+        <div class="pj-body">
+          <span class="pj-cat"><i></i>LLM + live web verification</span>
+          <h3 class="pj-title">Fact-Checking Web App</h3>
+          <p class="pj-lead">A Streamlit-based AI fact-checking system that reads PDFs, extracts factual claims and verifies them using live web data.</p>
+          <p class="pj-impl"><b class="pj-il">Implementation:</b> Streamlit app with PDF text extraction, LLM claim extraction, live web verification and Verified / Inaccurate / False classification.</p>
+          <div class="pj-tags"><span>Python</span><span>Streamlit</span><span>OpenAI</span><span>PyPDF2</span></div>
+          <div class="pj-actions"><button type="button" class="pj-case" data-case="factcheck">Case Study →</button><a class="pj-gh" href="https://github.com/Iamdeepaksaxena/Fact-Checking-Web-App" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg><span>GitHub</span></a></div>
+        </div>
       </article>
     </div>
+    <div class="pj-pager" id="pj-pager" aria-label="Project rows">
+      <button type="button" class="pj-pg-btn pj-pg-next" id="pj-next" aria-label="Show more projects">Click for more projects &rarr;</button>
+      <span class="pj-pg-info"><span id="pj-dots"></span><b id="pj-count">1 / 3</b></span>
+    </div>
+    <div class="pj-foot reveal"><a class="dk-all" href="https://github.com/Iamdeepaksaxena?tab=repositories" target="_blank" rel="noopener">See all projects on GitHub →</a></div>
   </div>
 </section>
+<div class="cs-modal" id="cs-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cs-title"><div class="cs-backdrop" data-close></div><div class="cs-panel" tabindex="-1"><button class="cs-x" type="button" data-close aria-label="Close case study">✕</button><div id="cs-content"></div></div></div>
 
 <!-- SKILLS -->
 <section id="skills" class="section" data-world="4">
   <div class="wrap">
-    <p class="kicker reveal">// 04 — skills</p>
+    <p class="kicker reveal">Skills</p>
     <h2 class="reveal d1">My <span class="grad">toolkit</span></h2>
-    <div class="skills-grid">
-      <div class="sphere-wrap reveal">
-        <canvas id="wordsphere" aria-label="Interactive 3D skill sphere. Drag to rotate."></canvas>
-        <small class="hint">drag to spin</small>
+    <div class="skill-marquee reveal" id="skill-marquee" aria-label="Skills"><div class="sm-row" data-dir="left"></div><div class="sm-row" data-dir="right"></div></div>
+    <div class="term reveal" id="term">
+      <div class="tm-bar"><span class="tm-dots"><i></i><i></i><i></i></span><span class="tm-title">deepak@portfolio: ~</span><span class="tm-sh">bash</span></div>
+      <div class="tm-cmds" role="group" aria-label="Suggested commands"></div>
+      <div class="tm-body"><div class="tm-out" aria-live="polite"></div>
+        <form class="tm-form" autocomplete="off"><label class="tm-prompt" for="tm-in"><span class="tm-user">deepak@portfolio</span><span class="tm-dim">:</span><span class="tm-path">~</span><span class="tm-dim">$&nbsp;</span></label><input id="tm-in" class="tm-in" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Terminal command"></form>
       </div>
-      <div class="skill-cats">
-        <div class="cat card reveal"><h4>Programming &amp; Data</h4><p>Python, SQL, Pandas, NumPy, PostgreSQL, Data Structures &amp; Algorithms</p></div>
-        <div class="cat card reveal d1"><h4>ML &amp; AI</h4><p>Scikit-learn, TensorFlow, LightGBM, NLP, Transformers, CNNs, RNNs, LSTMs</p></div>
-        <div class="cat card reveal d2"><h4>Generative &amp; Agentic AI</h4><p>Claude Code, Claude Agent SDK, Hugging Face, LangChain, LangGraph, RAG, Multi-Agent Systems, Prompt Engineering, Tool Calling, LoRA, DPO, PEFT</p></div>
-        <div class="cat card reveal d3"><h4>Optimization &amp; Backend</h4><p>Google OR-Tools (VRP), OSRM, FastAPI, Flask, MongoDB, REST APIs</p></div>
-        <div class="cat card reveal d4"><h4>Cloud &amp; DevOps</h4><p>AWS (EC2, S3, IAM, Bedrock, SageMaker), Docker, MLflow, DVC, Git, GitHub, Linux, GitHub Actions, Jenkins, SonarQube, CI/CD</p></div>
-      </div>
+      <div class="tm-status"><span>43 skills · 5 groups</span><span>Tab completes · ↑ history · Ctrl+L clears</span><span>UTF-8 · bash</span></div>
     </div>
   </div>
 </section>
@@ -214,40 +226,148 @@
 <!-- EDUCATION -->
 <section id="education" class="section short">
   <div class="wrap">
-    <p class="kicker reveal">// 05 — education &amp; certifications</p>
-    <div class="edu-grid">
-      <div class="card tilt reveal"><time>2023 – 2026</time><h3>B.Tech, Computer Science</h3><p class="org">Dr. A. P. J. Abdul Kalam Technical University</p><p class="score">CGPA 8.0 / 10</p></div>
-      <div class="card tilt reveal d1"><time>2019 – 2022</time><h3>Diploma, Electronics Engineering</h3><p class="org">Government Polytechnic Pilibhit</p><p class="score">77.74%</p></div>
-      <div class="card tilt reveal d2"><time>Certifications</time><h3>IBM &amp; HackerRank</h3>
-        <ul class="plain"><li>Machine Learning and Deep Learning — IBM</li><li>Data Science Methodology — IBM</li><li>HackerRank — 5★ SQL, 4★ Python</li></ul></div>
+    <p class="ed-sub ed-sub-first reveal">Education</p>
+    <div class="edu-grid edu2">
+      <div class="ed-card reveal">
+        <span class="ed-year">2023 – 2026</span>
+        <h3>B.Tech, Computer Science</h3>
+        <p class="org">Dr. A. P. J. Abdul Kalam Technical University</p>
+        <span class="ed-score">CGPA 8.0 / 10</span>
+      </div>
+      <div class="ed-card reveal d1">
+        <span class="ed-year">2019 – 2022</span>
+        <h3>Diploma, Electronics Engineering</h3>
+        <p class="org">Government Polytechnic Pilibhit</p>
+        <span class="ed-score">77.74%</span>
+      </div>
+    </div>
+    <p class="ed-sub reveal">Certifications</p>
+    <div class="cert-grid">
+      <a class="cert-tile reveal" href="https://courses.learnvista.skillsnetwork.site/certificates/d3a1a61ec01540859212ca6343fee3ee" target="_blank" rel="noopener noreferrer"><span class="ct-by">IBM</span><b>Python 101 for Data Science</b><span class="ct-go2">View certificate ↗</span></a>
+      <a class="cert-tile reveal d1" href="https://courses.learnvista.skillsnetwork.site/certificates/ffd7764cfbab435eb6f8646c72aece94" target="_blank" rel="noopener noreferrer"><span class="ct-by">IBM</span><b>Data Science Tools</b><span class="ct-go2">View certificate ↗</span></a>
+      <a class="cert-tile reveal d2" href="https://courses.learnvista.skillsnetwork.site/certificates/8ed2a18a707e4c078fcee270b9d87277" target="_blank" rel="noopener noreferrer"><span class="ct-by">IBM</span><b>Data Science Methodology</b><span class="ct-go2">View certificate ↗</span></a>
+      <a class="cert-tile reveal d3" href="https://courses.learnvista.skillsnetwork.site/certificates/884ba25052dc444b80adf5464d71a600" target="_blank" rel="noopener noreferrer"><span class="ct-by">IBM</span><b>Machine Learning with Python</b><span class="ct-go2">View certificate ↗</span></a>
+    </div>
+    <p class="ed-sub reveal">Extracurricular</p>
+    <div class="cert-grid">
+      <div class="cert-tile reveal"><span class="ct-by ct-hr">HackerRank</span><b>5★ SQL &nbsp;·&nbsp; 4★ Python</b><span class="ct-note">Coding profile</span></div>
     </div>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact" class="section contact" data-world="5">
-  <div class="wrap center">
-    <p class="kicker reveal">// 06 — contact</p>
-    <h2 class="reveal d1">Let's build something <span class="grad">intelligent</span>.</h2>
-    <p class="lead reveal d2">Open to AI/ML engineering roles and interesting problems. The fastest way to reach me is email.</p>
-    <div class="cta reveal d3">
-      <a class="btn primary" href="mailto:deepakkumar.blyy@gmail.com">deepakkumar.blyy@gmail.com</a>
+  <div class="ct-inner">
+    <div class="ct-head reveal">
+      <span class="dk-eyebrow">Contact</span>
+      <h2 class="dk-h2">Let's build something intelligent</h2>
+      <p class="ct-lead">Open to AI/ML engineering and SDE roles, and to interesting problems. Send a message and it lands straight in my inbox.</p>
     </div>
-    <div class="socials reveal d4">
-      <a href="https://linkedin.com/in/its-deepak-kumar" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/Iamdeepaksaxena" target="_blank" rel="noopener">GitHub</a>
-      <a href="tel:+917902186774">+91 79021 86774</a>
-      <a href="assets/Deepak_Kumar_Resume.pdf" download>Resume</a>
+    <div class="ct-grid">
+      <div class="ct-left">
+        <div class="ct-card reveal">
+          <div class="ct-card-top"><h3>Connect with Deepak</h3><span class="ct-pill">Contact node 01</span></div>
+          <a class="ct-row" href="mailto:deepakkumar.blyy@gmail.com">
+            <span class="ct-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <span class="ct-tx"><b>Email</b><small>deepakkumar.blyy@gmail.com</small></span><span class="ct-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="ct-row" href="https://linkedin.com/in/its-deepak-kumar" target="_blank" rel="noopener">
+            <span class="ct-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.1zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.4H3.6V9h3.5v11.4z"/></svg></span>
+            <span class="ct-tx"><b>LinkedIn</b><small>Professional network</small></span><span class="ct-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="ct-row" href="https://github.com/Iamdeepaksaxena" target="_blank" rel="noopener">
+            <span class="ct-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg></span>
+            <span class="ct-tx"><b>GitHub</b><small>Projects and code</small></span><span class="ct-go" aria-hidden="true">↗</span>
+          </a>
+          <a class="ct-row" href="tel:+917902186774">
+            <span class="ct-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <span class="ct-tx"><b>Phone</b><small>+91 79021 86774</small></span><span class="ct-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="ct-card ct-focus reveal d1">
+          <span class="ct-kicker">Current focus</span>
+          <div class="ft-tags"><span>Machine Learning</span><span>Generative AI</span><span>RAG Systems</span><span>LLM Fine-tuning</span><span>FastAPI</span></div>
+          <p>Open to AI/ML and SDE roles. <a href="assets/Deepak_Kumar_Resume.pdf" download>Download my resume</a></p>
+        </div>
+      </div>
+      <form class="ct-card ct-form reveal d1" id="contact-form" novalidate>
+        <div class="ct-form-top">
+          <div><span class="ct-kicker">Direct message</span><h3>Start a conversation</h3></div>
+          <span class="ct-send-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></span>
+        </div>
+        <div class="ct-two">
+          <label>Your name<input name="name" type="text" autocomplete="name" placeholder="Enter your name" maxlength="80" required></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required></label>
+        </div>
+        <label>What would you like to discuss?
+          <select name="topic">
+            <option value="">Choose a topic (optional)</option>
+            <option>Job opportunity (AI/ML or SDE)</option>
+            <option>Project collaboration</option>
+            <option>A question about my work</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" rows="6" placeholder="Tell me a little about your idea, opportunity or question..." maxlength="2000" required></textarea></label>
+        <input class="ct-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="ct-foot">
+          <button class="ct-submit" type="submit"><span>Send message</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></button>
+          <p class="ct-status" id="ct-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
     </div>
   </div>
-  <footer>© <span id="year"></span> Deepak · Built with Three.js</footer>
 </section>
 
 </main>
 
+<footer class="ft">
+  <div class="ft-glow" aria-hidden="true"></div>
+  <div class="ft-inner">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a class="ft-logo" href="#hero" aria-label="Deepak home"><span class="ft-mark">DK</span><span class="ft-word">Deepak</span></a>
+        <p>Building practical systems in AI, Machine Learning and Generative AI, shipped with FastAPI, Docker and CI/CD.</p>
+        <div class="ft-soc">
+          <a href="https://github.com/Iamdeepaksaxena" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+          <a href="https://linkedin.com/in/its-deepak-kumar" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.1zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.4H3.6V9h3.5v11.4z"/></svg></a>
+          <a href="mailto:deepakkumar.blyy@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
+      </div>
+      <nav class="ft-col" aria-label="Footer navigation">
+        <h2>Explore</h2>
+        <a href="#hero">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="ft-col">
+        <h2>Current Focus</h2>
+        <div class="ft-tags"><span>Machine Learning</span><span>Generative AI</span><span>RAG Systems</span><span>LLM Fine-tuning</span><span>FastAPI</span></div>
+      </div>
+      <div class="ft-col">
+        <h2>Let’s Connect</h2>
+        <p>Open to AI/ML and SDE roles. Have an idea to build? I’d be glad to hear from you.</p>
+        <a class="ft-cta" href="mailto:deepakkumar.blyy@gmail.com"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Get in touch</span></a>
+        <a class="ft-link" href="assets/Deepak_Kumar_Resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>© <span id="year"></span> <b>Deepak</b>. All rights reserved.</p>
+      <p>Built with <span class="ft-heart">♥</span> · AI/ML Engineer &amp; SDE</p>
+      <a class="ft-top" href="#hero">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+
+
 <script src="vendor/three.min.js"></script>
-<script src="js/theme.js?v=13"></script>
-<script src="js/rag.js?v=13"></script>
-<script src="js/main.js?v=13"></script>
+<script src="js/theme.js?v=54"></script>
+<script src="js/rag.js?v=54"></script>
+<script src="js/visuals3d.js?v=54"></script>
+<script src="js/cases.js?v=54"></script>
+<script src="js/config.js?v=55"></script>
+<script src="js/contact.js?v=59"></script>
+<script src="js/widget.js?v=55"></script>
+<script src="js/sdlc3d.js?v=16"></script>
+<script src="js/terminal.js?v=66"></script>
+<script src="js/main.js?v=60"></script>
 </body>
 </html>
